@@ -1,4 +1,4 @@
-To upgrade MongoDB from 2.4.10 to Mongo 3.0.3 it is requiered to upgrade to Mongo 2.6 first, and upgrade authorization 
+To upgrade MongoDB from 2.4.10 to Mongo 3.0.3 it is requiered to upgrade to Mongo 2.6 first, and upgrade authorization. Here are steps to do it using DevBox:
 
 1. Shutdown MongoDB daemon: `mongod --dbpath /var/lib/mongo --shutdown`
 2. Install MongoDB 2.6.10.
